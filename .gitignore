@@ -1,0 +1,15 @@
+/build/
+/build_arduino/
+/managed_components/
+/test_out/
+/__pycache__/
+/sdkconfig
+/sdkconfig.old
+/host.dll
+/host.lib
+/host.obj
+/host.so
+/vendor/*.a
+/backups/
+/flash.log
+/flash-ready.log
